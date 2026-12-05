@@ -19,23 +19,23 @@ Count by image:
 | Worker Pool | Implementation | Version | Engine | Revision | OS | Arch | GO | Total Workers | Total Capacity |
 | --- | --- | --- | --- | --- | --- | --- | --- | ---: | ---: |
 | **proj-bors-ng/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
-| **proj-bugbug/batch** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 1419 | 1419 |
-| **proj-bugbug/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 583 | 583 |
-| **proj-bugbug/compute-large** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 67 | 67 |
-| **proj-bugbug/compute-small** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 53 | 53 |
-| **proj-bugbug/compute-smaller** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 1338 | 1338 |
-| **proj-bugbug/compute-super-large** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 48 | 48 |
-| **proj-bugbug/firefox-build** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 36 | 36 |
-| **proj-git-cinnabar/linux** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 11 | 11 |
+| **proj-bugbug/batch** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 1950 | 1950 |
+| **proj-bugbug/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 906 | 906 |
+| **proj-bugbug/compute-large** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 69 | 69 |
+| **proj-bugbug/compute-small** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 44 | 44 |
+| **proj-bugbug/compute-smaller** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 1879 | 1879 |
+| **proj-bugbug/compute-super-large** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 42 | 42 |
+| **proj-bugbug/firefox-build** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 80 | 80 |
+| **proj-git-cinnabar/linux** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 119 | 119 |
 | **proj-git-cinnabar/windows** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | windows | amd64 | 1.27.4 | 2 | 2 |
-| **proj-misc/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 31 | 31 |
-| **proj-misc/tutorial** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 7 | 7 |
-| **proj-mozci/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 51 | 51 |
+| **proj-misc/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 20 | 20 |
+| **proj-misc/tutorial** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 15 | 15 |
+| **proj-mozci/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 75 | 75 |
 | **proj-mozci/compute-small** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
-| **proj-mozci/compute-smaller** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 20229 | 20229 |
-| **proj-mozci/generic-worker-ubuntu-24-04** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 20 | 20 |
+| **proj-mozci/compute-smaller** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 20171 | 20171 |
+| **proj-mozci/generic-worker-ubuntu-24-04** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 31 | 31 |
 | **proj-releng/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
-| **proj-relman/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 320 | 320 |
+| **proj-relman/ci** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 54 | 54 |
 | **proj-relman/code-analysis-1-decision** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
 | **proj-relman/code-analysis-1-linux-docker** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
 | **proj-relman/code-analysis-1-linux-gcp** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
@@ -43,13 +43,13 @@ Count by image:
 | **proj-relman/code-analysis-3-linux-docker** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
 | **proj-relman/code-analysis-3-linux-gcp** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
 | **proj-relman/decision** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
-| **proj-relman/generic-worker-ubuntu-24-04** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 304 | 304 |
+| **proj-relman/generic-worker-ubuntu-24-04** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 123 | 123 |
 | **proj-relman/linux-docker** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
 | **proj-relman/linux-gcp** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
-| **proj-relman/untrusted-docker** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 54 | 54 |
-| **proj-relman/win2022** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | windows | amd64 | 1.27.4 | 53 | 53 |
+| **proj-relman/untrusted-docker** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 32 | 32 |
+| **proj-relman/win2022** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | windows | amd64 | 1.27.4 | 2 | 2 |
 | **proj-webrender/ci-linux** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 2 | 2 |
-| **proj-wpt/ci-gw** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 4089 | 4089 |
+| **proj-wpt/ci-gw** | generic-worker | 117.1.0 | multiuser | 0c7c8924f3 | linux | amd64 | 1.27.4 | 3755 | 3755 |
 
 
 ## Docker Worker
